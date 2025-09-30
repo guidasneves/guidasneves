@@ -6,7 +6,7 @@ I am a data and technology enthusiast passionate about combining theory & techno
 
 I am very determined, organized, curious, data-driven, open-minded, proactive, entrepreneurial spirit, a big dreamer, I have a great desire to learn and transform the impossible into the possible, I like to study, proficient in data democratization, in providing insights into business. Adaptability to changes and technological developments, results-oriented, customer-focused, I manage multiple demands and deadlines simultaneously, with excellent communication skills to interact with different areas and stakeholders, and deeply interested in research and applied science.
 
-What will I do today? The same thing i do every day. Try to take over the world ~with data~!
+What will I do today? The same thing i do every day. Try to take over the world \~with data\~!
 
 ## Contact Info
 * [LinkedIn](https://www.linkedin.com/in/guilherme-neves-silva/)
