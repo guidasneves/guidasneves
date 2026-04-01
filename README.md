@@ -1,10 +1,13 @@
 # Hi, I am Guilherme Neves Silva 👋
+I am a data scientist with 5+ years of work experience in traditional machine learning and deep learning models (regression, classification, clustering, recommendation system, anomaly detection, time series, NLP, transformers, computer vision), generative AI (LLMs), RAGs and agents (LangChain, LangGraph, LlamaIndex, Ollama), fine-tuning pre-trained models, ETL, preprocessing, data analysis, cloud computing (AWS, Azure, Databricks, GCP), MLOps and monitoring models in production (MLflow, Control-M, Docker), and data visualization (Power BI, Tableau, Looker). I have four articles published on Medium, one is about a project I created, an end-to-end Spotify recommendation system, the other three are from the same sentiment rating system about Marvel comics that I created end-to-end. I have solid knowledge in python, SQL, machine learning, deep learning and generative AI (scikit-learn, TensorFlow, PyTorch, NLTK).
 
-Data Scientist with expertise in Machine Learning and Deep Learning models (NLP, Transformers, LSTMs, GRUs, Computer Vision, Language Models, Clustering, RecSys, Anomaly Detection, Time Series), Generative AI models (LLMs), RAGs, development of AI models, fine-tuning pre-trained models, cloud computing, testing, monitoring and maintenance of models, and continuous improvement for process optimization. I have four articles published on Medium, one is about a project I created, an end-to-end Spotify recommendation system, the other three are from the same sentiment rating system about Marvel comics that I created end-to-end.
+I am a data, physic, math and technology enthusiast, very curious, determined, proactive, adaptable and easygoing. I like to study and I have a great desire to learn and transform the impossible into the possible. I am adaptable to changes and technological developments, result-oriented, customer-focused, I manage multiple demands and deadlines simultaneously, with excellent communication skills to interact with different areas and stakeholders.
 
-I am a data, physic, math and technology enthusiast, curious and passionate about combining theory & technology to solve real-world problems, developing solutions that drive change and real impact with machine learning and AI, transforming the way we live and transforming the data into tangible business value, communicating results and collaborating on data products development!
+Bachelor's degree in Computer Science with 4 specializations: machine learning, deep learning, natural language processing (NLP), and TensorFlow developer.
 
-I am very determined, organized, curious, data-driven, open-minded, proactive, entrepreneurial spirit, a big dreamer, I have a great desire to learn and transform the impossible into the possible, I like to study, proficient in data democratization, in providing insights into business. Adaptability to changes and technological developments, results-oriented, customer-focused, I manage multiple demands and deadlines simultaneously, with excellent communication skills to interact with different areas and stakeholders, and deeply interested in research and applied science.
+Certifications:
+- Databricks Generative AI Fundamentals;
+- Databricks Lakehouse Fundamentals.
 
 What will I do today? The same thing i do every day. Try to take over the world \~with data\~!
 
